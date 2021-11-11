@@ -5,5 +5,5 @@ The following are the various due dates for the programming assignments in this 
 * Revised submission: Saturday, November 13th, 2021 by 11:59pm
 
 [Assignment 4](https://github.com/douglascraigschmidt/CS-5253/tree/master/assignment4)
-* Initial submission: Tuesday, November 23rd, 2021 by 11:59pm
+* Initial submission: Friday, November 19th, 2021 by 11:59pm
 * Revised submission: with the final submission of assignment 4
