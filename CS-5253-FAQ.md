@@ -94,3 +94,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 15. **When are the final revised submissions due for each programming assignment?**
 
     The date for the revised version of each assignment will be posted after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments.
+
+16. **When will the screencasts and PDF slides of the Live Sessions be available?**
+
+    The screencasts and PDF slides for each Live Session will be posted in the "Live Sessions" portion of the Brightspace "Contents" table by day after each session. The slides (and topics covered) often change right up to the start of class, so they are not available ahead of time.
