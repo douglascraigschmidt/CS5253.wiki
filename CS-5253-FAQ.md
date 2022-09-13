@@ -93,7 +93,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
 15. **When are the final revised submissions due for each programming assignment?**
 
-    The date for the revised version of each assignment will be posted after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments.
+    The date for the revised version of each assignment will be posted [here](https://github.com/douglascraigschmidt/CS5253/wiki/Assignment-Deadlines) after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments.  Please note that two part assignments (e.g., assignment 1a and assignment 1b) will be graded as a single unit after the final solution for the "b" part of the assignment has been submitted.
 
 16. **When will the screencasts and PDF slides of the Live Sessions be available?**
 
