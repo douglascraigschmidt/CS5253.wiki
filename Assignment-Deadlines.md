@@ -6,8 +6,8 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1b](https://github.com/douglascraigschmidt/CS5253/tree/master/assignment1b)
 * Initial submission: Monday, September 19th, 2022 by 11:59pm
-* Revised submission: Tuesday, September 27th, 2022 by 11:59pm
+* Final submission: Tuesday, September 27th, 2022 by 11:59pm
 
 [Assignment 2](https://github.com/douglascraigschmidt/CS5253/tree/master/assignment2)
 * Initial submission: Tuesday, October 4th, 2022 by 11:59pm
-* Revised submission: TBD
+* Final submission: Wednesday, October 12th, 2022 by 11:59pm
