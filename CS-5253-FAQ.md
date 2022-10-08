@@ -98,3 +98,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 16. **When will the screencasts and PDF slides of the Live Sessions be available?**
 
     The screencasts and PDF slides for each Live Session will be posted in the "Live Sessions" portion of the Brightspace "Contents" table by day after each session. The slides (and topics covered) often change right up to the start of class, so they are not available ahead of time.
+
+17. **How can we get help on our programming assignments?**
+
+    If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
