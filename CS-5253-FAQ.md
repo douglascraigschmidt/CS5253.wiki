@@ -102,3 +102,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 17. **How can we get help on our programming assignments?**
 
     If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
+
+18. **How do we find out our grades on the programming assignments?**
+
+    You can determine your grades on the programming assignments by running the auto-grader that's included in the gradle tab.  There's a 5% deduction for each failed test.  It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will also receive a 5% penalty for not passing earlier tests.  Moreover, if you don't run the auto-grader prior to submitting your initial solution your program will not be reviewed.
