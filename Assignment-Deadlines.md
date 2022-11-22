@@ -18,4 +18,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 4](https://github.com/douglascraigschmidt/CS5253/tree/master/assignment4)
 * Initial submission: Friday, November 18th, 2022 by 11:59pm
-* Final submission: TBD
+* Final submission: Wednesday, November 30th, 2022 by 11:59pm
