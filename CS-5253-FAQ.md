@@ -106,3 +106,8 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 18. **How do we find out our grades on the programming assignments?**
 
     You can determine your grades on the programming assignments by running the auto-grader that's included in the gradle tab.  There's a 5% deduction for each failed test.  It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will also receive a 5% penalty for not passing earlier tests.  Moreover, you must run the auto-grader prior to submitting your initial solution and push the resulting GRADE file to your GitLab repo or your program will not be reviewed.
+
+18. **Is it required to submit programming assignment solutions for the initial review?**
+
+    Initial submissions that aren't turned in by the due date/time will not be reviewed by the course instructor.  Moreover, students who do not submit their assignments for review on time will receive a 0 for their final grade on the assignment. The code submitted to the course instructor for review must compile correctly "out-of-the-box" and must make a "good faith" effort
+to address all the "TODO" comments and follow the specification. Submissions that do not meet these criteria will not be reviewed and will receive a 0 as the final grade.
