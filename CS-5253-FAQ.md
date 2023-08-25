@@ -111,3 +111,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
     Initial submissions that aren't turned in by the due date/time will not be reviewed by the course instructor.  Moreover, students who do not submit their assignments for review on time will receive a 0 for their final grade on the assignment. The code submitted to the course instructor for review must compile correctly "out-of-the-box" and must make a "good faith" effort
 to address all the "TODO" comments and follow the specification. Submissions that do not meet these criteria will not be reviewed and will receive a 0 as the final grade.
+
+19. **How can we generate an SSH key for use with GitLab and GitHub?**
+
+    GitHub has great docs for SSH key generation [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
