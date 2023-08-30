@@ -4,7 +4,7 @@ All the assignments and example source code provided at
 
 are designed for use with modern Java and Android Studio. 
 
-The latest version of Android Studio is available for download from <A HREF="https://developer.android.com/studio">here</A>.  You'll need to download/install the Android 17 version API level 33 (which can be downloaded via Android Studio's <A HREF="https://developer.android.com/studio/command-line/sdkmanager">SDK manager</A>) and the Java SDK (which should be bundled along with the Android SDK).  You can download all the Java source code <A HREF="jdk8.java.net/download.html ">here</a> and you
+The latest version of Android Studio is available for download from <A HREF="https://developer.android.com/studio">here</A>.  You'll need to download/install the Android 13 version API level 33 (which can be downloaded via Android Studio's <A HREF="https://developer.android.com/studio/command-line/sdkmanager">SDK manager</A>) and the Java SDK (which should be bundled along with the Android SDK).  You can download all the Java source code <A HREF="jdk8.java.net/download.html ">here</a> and you
 can download all the Android source code online <A HREF="http://source.android.com">here</a>.
 
 You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account and have logged in you will find a screen that looks like this:
