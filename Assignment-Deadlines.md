@@ -12,3 +12,7 @@ The following are the various due dates for the programming assignments in this 
 * Initial submission: Monday, October 9th, 2023 by 11:59pm
 * Revised submission: with the final submission of assignment 3b
 
+[Assignment 3b](https://github.com/douglascraigschmidt/CS5253/tree/master/assignment3b)
+* Initial submission: Thursday, October 19th, 2023 by 11:59pm
+* Revised submission: with the final submission of assignment 3b
+
