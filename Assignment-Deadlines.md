@@ -18,5 +18,8 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 4](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4)
 * Initial submission: Wednesday, November 8th, 2023 by 11:59pm
-* Wednesday, November 15th, 2023 by 11:59pm
+* Revised submission: Wednesday, November 15th, 2023 by 11:59pm
 
+[Assignment 5](https://github.com/douglascraigschmidt/CS253/tree/master/assignment5)
+* Initial submission: Friday, December 1st, 2023 by 11:59pm
+* Revised submission: with the final submission of assignment 5
