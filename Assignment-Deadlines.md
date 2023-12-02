@@ -22,4 +22,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 5](https://github.com/douglascraigschmidt/CS5253/tree/master/assignment5)
 * Initial submission: Friday, December 1st, 2023 by 11:59pm
-* Revised submission: Wednesday, December 6th, 2023 by 11:59pm
+* Revised submission: Friday, December 8th, 2023 by 11:59pm
